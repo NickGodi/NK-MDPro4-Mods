@@ -1,3 +1,3 @@
-ee2c1a27e3f3d2e2861e8383a19a7db58d64be95497fef446a7ab263fecdedbd  NK-Auto-Batalha-0.2.10.zip
-fdeb3a8a7c1836efd53b1cad8ebe4b1ca6b8967e4f81193104323e09a41c0a88  NK-Correcoes-0.2.4.zip
+6adcb6269b3be93d3102c64de7666b3a2aa674de9c9bad58a926db6ef09a1617  NK-Auto-Batalha-0.2.11.zip
+e0b243171db387bb31fea49af3c6c4962dd2b27869f81a1041cf12c3718d7e8e  NK-Correcoes-0.2.5.zip
 f62fd9306008522fcd976e201c036089bc19c85ec57939562eb1aff19ba9cfb4  Zona-Central-v2.py
